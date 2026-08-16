@@ -1,0 +1,33 @@
+/* Reset default page margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the background video */
+#bg-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1; /* Places the video behind everything else */
+    object-fit: cover; /* Prevents stretching or distortion */
+}
+
+/* Style the text content container */
+.content {
+    position: relative;
+    z-index: 1; /* Ensures text stays above the video layer */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.4); /* Optional: Dark overlay to make text more readable */
+}

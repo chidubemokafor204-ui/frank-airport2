@@ -1,0 +1,58 @@
+header{
+    font-family: algerian;
+    text-align: center;
+    font-size: 40px;
+    color: blue;
+}
+body{
+    background-image:url(200th.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+p{
+    font-family: Harlow solid;
+    font-size: 29px;
+    
+}
+form{
+    font-family: Harlow;
+    
+
+}
+h2{
+   color: red; 
+}
+th{
+font-family: Harlow solid;
+    font-size: 29px;
+    color: rgb(255, 229, 229); 
+    
+}
+td{
+font-family: Harlow solid;
+    font-size: 29px;
+    color: rgb(255, 229, 229); 
+   
+}
+.f1{
+    font-family: Harlow solid;
+    font-size: 31px;
+    color: red;
+    
+}
+.f2{
+    font-family: Harlow solid;
+    font-size: 31px;
+    color: rgb(255, 229, 229);
+    text-align: center;
+    
+}
+.f4{
+    color: rgb(255, 229, 229);
+    font-family: Harlow solid;
+    font-size: 31px;
+   
+}
+table{
+    border: 1px solid black;
+}

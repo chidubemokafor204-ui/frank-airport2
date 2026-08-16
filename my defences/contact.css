@@ -1,0 +1,85 @@
+header{
+    font-family: algerian;
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    font-family: harlow solid;
+    background-image: url(321st.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0%;
+   
+}
+    footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+    height: 10px;
+    margin-left: -7px;
+    margin-right: -7px;
+    margin-top: 17px;
+    margin-bottom: -7px;
+    }
+    .damp{
+        font-family: Harlow solid;
+        font-size: 29px;
+        color: bisque;
+    }
+    .dam{
+        font-size: 29px;
+        margin-top: 97px;
+        font-family: Harlow solid;
+        color: bisque;
+    }
+
+    .damps{
+         font-size: 29px;
+        margin-bottom: 67px;
+        font-family: Harlow solid;
+        color: bisque;
+    }
+    form{
+        margin-top: 20px;
+    }
+    input,textarea{
+        width: 500px;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    
+     a{
+    height: 40px;
+    text-decoration: none;
+    color: white;
+   
+}
+#s{
+    border: none;
+    height: 20px;
+    border-radius: 9px;
+    font-size: 27px;
+    background-color: blue;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+#s:hover{
+    font-size: 27px;
+    background-color: black;
+    color: red;
+    cursor: pointer;
+}
+h2{
+    font-family: HoloLens MDL2 Assets;
+    font-size: 30px;
+    text-decoration: underline;
+}

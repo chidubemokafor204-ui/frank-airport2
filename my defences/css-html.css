@@ -1,0 +1,111 @@
+header{
+    font-family: algerian;
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+    text-decoration: underline;
+}
+
+body{
+    background-image:url("learn.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    display:flex;
+    justify-content: flex-end;
+    gap: 9px;
+    margin-bottom: 90px;
+    
+}
+a{
+    height: 40px;
+    text-decoration: none;
+    color: black;
+}
+#s{
+    border: 1px solid black;
+    height: 20px;
+    border-radius: 9px;
+    padding: 2px;
+    font-size: 27px;
+    padding-bottom: 14px;
+    
+}
+#p{
+    border: 1px solid black;
+    height: 20px;
+    border-radius: 9px;
+    padding: 2px;
+     font-size: 27px;
+    padding-bottom: 14px;
+
+}
+#a{
+    border: 1px solid black;
+    height: 20px;
+border-radius: 9px;
+    padding: 2px;
+     font-size: 27px;
+    padding-bottom: 14px;
+}
+#n{
+    border: 1px solid black;
+    height: 20px;
+border-radius: 9px;
+    padding: 2px;
+    margin-right: 50px;
+     font-size: 27px;
+    padding-bottom: 14px;
+}
+#s:hover{
+color: red;
+background-color: black;
+}
+#p:hover{
+color: red;
+background-color: black;
+}
+#a:hover{
+color: red;
+background-color: black;
+}
+#n:hover{
+color: red;
+background-color: black;
+}
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+marquee{
+    font-family:freestyle script;
+    font-size:40px;
+}
+footer{
+    font-size: 19px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
+     Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: black;
+    color: white;
+    padding-top: 14px;
+    padding-bottom: 14px;
+   margin: -13px;
+    text-align: center;
+}
+footer a{
+    color: lightblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+     'Open Sans', 'Helvetica Neue', sans-serif;
+     font-size: 19px;
+     padding-left: 90px;
+}
+.book{
+    color: lightblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+     'Open Sans', 'Helvetica Neue', sans-serif;
+     font-size: 19px;
+     padding-right: 90px;
+}
